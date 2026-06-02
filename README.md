@@ -20,10 +20,27 @@
 
 <br>
 
+<p align="center">
+  <img src="./Repo_Image/GraspALL_Overview.png" alt="GraspALL Overview" width="90%" />
+</p>
+
+<p align="center">
+<b>The grasping performance of GraspALL in the living room (left) and bedroom (right) scenes under different illumination
+conditions.</b>
+</p>
+
+<p align="center">
+  <img src="./Repo_Image/GraspALL_Model.png" alt="GraspALL Model" width="90%" />
+</p>
+
+<p align="center">
+<b>Overview of GraspALL model</b>
+</p>
+
 ## TODO
 
 - [ ] Release the model code and MIGG dataset.
-- [ ] Release simulation assets and validation environment.
+- [ ] Release simulation assets and evaluation environment.
 
 ## Acknowledgement
 
