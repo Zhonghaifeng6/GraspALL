@@ -1,0 +1,9 @@
+torch
+torchvision
+numpy
+pillow
+opencv-python
+tqdm
+scipy
+timm
+mmcv
