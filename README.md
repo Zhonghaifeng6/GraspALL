@@ -39,7 +39,7 @@ conditions.</b>
 
 ## TODO
 
-- [ ] Release the model code and MIGG dataset.
+- [x] Release the model code, <a href="https://drive.google.com/file/d/1sPdWhs7uebueDkEJOJXiukG5mDlS0zTD/view?usp=drive_link" target="_blank">checkpoints</a> and <a href="https://drive.google.com/file/d/1sPdWhs7uebueDkEJOJXiukG5mDlS0zTD/view?usp=drive_link" target="_blank">MIGG dataset</a>.
 - [ ] Release simulation assets and evaluation environment.
 
 ## Acknowledgement
@@ -57,4 +57,3 @@ If you find this project useful, please consider citing GraspALL:
   booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition},
   year={2026}
 }
-```
