@@ -1,0 +1,10 @@
+numpy
+pillow
+opencv-python
+matplotlib
+imageio
+scipy
+scikit-learn
+plyfile==1.1.3
+termcolor==3.3.0
+tqdm

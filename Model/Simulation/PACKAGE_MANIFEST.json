@@ -1,0 +1,877 @@
+[
+  {
+    "path": ".configured_root",
+    "sha256": "316cbb528a080d0d29f37934388f24f6be02a23c6f835ca3e95934f7cc4cca6a",
+    "bytes": 43
+  },
+  {
+    "path": ".gitignore",
+    "sha256": "94fd9203b9ec76b8ae8bd71c7663ceada194937d21166b90b0490f37fc31fa8e",
+    "bytes": 137
+  },
+  {
+    "path": "archive/config_fragments/garment_path_test.py.txt",
+    "sha256": "50dfc4313bf7c07a32c22ed0a1cce482312b714e460ab1f6b06332bf511421be",
+    "bytes": 18852
+  },
+  {
+    "path": "archive/config_fragments/garment_test.py.txt",
+    "sha256": "b9811e15a1260e3fb5cb572e73d1ebf34b46f69c9970482b3cb99b707c11db61",
+    "bytes": 21770
+  },
+  {
+    "path": "Env_Config/Camera/Basket_Point_Cloud_Camera-.py",
+    "sha256": "3e0dfdce8497bfce737729b1cb310747dbcadba6cf233bf6528bd97c52bec88e",
+    "bytes": 17914
+  },
+  {
+    "path": "Env_Config/Camera/Basket_Point_Cloud_Camera-Grasp版.py",
+    "sha256": "ed9bedc4aaafa8622392ee0c124715cebf188c3b3d2f795fe2ce05d0c5eb4709",
+    "bytes": 12577
+  },
+  {
+    "path": "Env_Config/Camera/Bed_Camera.py",
+    "sha256": "0092885af67443f08a4cf54b5e061b9f0250d4ee4b13201bb2d08196a25db27c",
+    "bytes": 15425
+  },
+  {
+    "path": "Env_Config/Camera/Recording_Camera.py",
+    "sha256": "d0740b1bbc57d807439babefabf6eb2f8408c10c094a72b17bcab828870b2d34",
+    "bytes": 6705
+  },
+  {
+    "path": "Env_Config/Camera/Sofa_Point_Cloud_Camera-Grasp版.py",
+    "sha256": "2cf0958d7a8e80350f0412c57218e37c76235b7583d959dcb24de34f2cf2674b",
+    "bytes": 15329
+  },
+  {
+    "path": "Env_Config/Camera/Sofa_Point_Cloud_Camera-数据采集版-Fig2修改bug版.py",
+    "sha256": "f3cdb5c2a01eae0faa99c7e55b31286d484cd89800678bf0fbbaed19fa8552d4",
+    "bytes": 52974
+  },
+  {
+    "path": "Env_Config/Camera/Sofa_Point_Cloud_Camera-数据采集版本 copy 2.py",
+    "sha256": "d8a714e989a5f64c45dd20b3b0139821742a5d2e6ca34b0d548cffd80b98db01",
+    "bytes": 82526
+  },
+  {
+    "path": "Env_Config/Camera/Sofa_Point_Cloud_Camera.py",
+    "sha256": "8a0c4122bb55473709511e5e10038ac7d0325e7c343c715c0c055c63e0fa7835",
+    "bytes": 25634
+  },
+  {
+    "path": "Env_Config/Camera/WashMachine_Point_Cloud_Camera.py",
+    "sha256": "c45815a3b00e6e87b983995159b0b85592d11087335502664712a2b628c21db4",
+    "bytes": 11371
+  },
+  {
+    "path": "Env_Config/Config/bed_config.py",
+    "sha256": "a739bfbdb2a78d8c998f3ab3886f0391eae36fb79dcb63c71fa0a7fe1e15bb99",
+    "bytes": 15961
+  },
+  {
+    "path": "Env_Config/Config/sofa_config.py",
+    "sha256": "1417e3464ad311912879d05183fd88ec4cafcbbc72686bae4ccd1464174168b7",
+    "bytes": 17993
+  },
+  {
+    "path": "Env_Config/Config/wash_machine_config.py",
+    "sha256": "459b82e258f64e9ebe3259efe82d53508d3e8ca4437d8be2f3516293e724f383",
+    "bytes": 22978
+  },
+  {
+    "path": "Env_Config/Garment/Garment.py",
+    "sha256": "6ff64b3837c9da8e96f368cf4e5cadc8679d47722ed0b3c31afbcfa135099c73",
+    "bytes": 7628
+  },
+  {
+    "path": "Env_Config/Model/pointnet2_Pick_Model.py",
+    "sha256": "5a1f549aa3a1ef97e2f7b6240baf36f29a4012ab9d27f2a43924e30dff489a6d",
+    "bytes": 3415
+  },
+  {
+    "path": "Env_Config/Model/pointnet2_Place_Model.py",
+    "sha256": "9194fb973d3ce412364a4fc39d5a63f9ca4910e97bbf915ec273961b844fd4c1",
+    "bytes": 6053
+  },
+  {
+    "path": "Env_Config/Model/pointnet2_Retrieve_Model.py",
+    "sha256": "3820add6c8178c23a98d9325f1645258017d1405523877fcfb8b6347a5763b64",
+    "bytes": 3581
+  },
+  {
+    "path": "Env_Config/Model/pointnet2_utils.py",
+    "sha256": "f289c33c0409cd29ebf18b0933a72c3e49833aeaa5988c91723df4b500012b06",
+    "bytes": 11400
+  },
+  {
+    "path": "Env_Config/Robot/WrapFranka.py",
+    "sha256": "7a920578046d1132e7645d1a08c9109969c1892b4cfb64fde76c1eca602a3602",
+    "bytes": 25977
+  },
+  {
+    "path": "Env_Config/Room/Room.py",
+    "sha256": "06e35a33d4e0f60275468356a58be2e33e1a97c685d1852f3b85d09bf36b7664",
+    "bytes": 5800
+  },
+  {
+    "path": "Env_Config/Utils_Project/affordance.py",
+    "sha256": "b5d124fa24ab79380bda630cda39a81f7d7b97568587b45369432cac200fd921",
+    "bytes": 78188
+  },
+  {
+    "path": "Env_Config/Utils_Project/AttachmentBlock.py",
+    "sha256": "f1637350e58925b99d03369845623ec1d9f0d06cfe2bab3f9bf1955375ef0fab",
+    "bytes": 4105
+  },
+  {
+    "path": "Env_Config/Utils_Project/Bed_Collision_Group.py",
+    "sha256": "4f89d5330ca3520f31fd323c4e09d0761d8dbad459e71096ac49d6047ac7e3ec",
+    "bytes": 6275
+  },
+  {
+    "path": "Env_Config/Utils_Project/Sofa_Collision_Group.py",
+    "sha256": "0ea099d33e2f45f0ec0a12bc697d867e470c9a56780d85574c5e082807b16cc3",
+    "bytes": 6029
+  },
+  {
+    "path": "Env_Config/Utils_Project/utils.py",
+    "sha256": "bac59d9e13c4e05bd480f221ffff6983c7a8a7991a1968bfb9d6a1155a4fa2e6",
+    "bytes": 22582
+  },
+  {
+    "path": "Env_Data_Collection/Bed_Data_Collection.py",
+    "sha256": "dbb19a8c9b56cea6e64e216d50613c54522259a8302cc636a67fcdf2211406a0",
+    "bytes": 15843
+  },
+  {
+    "path": "Env_Data_Collection/Bed_Data_Collection.sh",
+    "sha256": "51b8d24c1bdfc46ce80142c746887d6d7bcc2fc2eba420ee580626fbeb7660a1",
+    "bytes": 794
+  },
+  {
+    "path": "Env_Data_Collection/GraspALL_Bed_Demo.py",
+    "sha256": "bb9bd79ea647bc76daa3dae68daaeb42ed1459a5cfc3f421517f98895ab93428",
+    "bytes": 20363
+  },
+  {
+    "path": "Env_Data_Collection/GraspALL_Bed_Demo.sh",
+    "sha256": "78a831a087a4aa872164b73fb98a6e67af9f0defee3118006672da04608e9b5a",
+    "bytes": 1490
+  },
+  {
+    "path": "Env_Data_Collection/GraspALL_Bed_Demo_sh.py",
+    "sha256": "9896be4ebc9fa9cd8069383cedbe90de155fbb73ddc9c3b54e5fd7e69abf6fd5",
+    "bytes": 22272
+  },
+  {
+    "path": "Env_Data_Collection/GraspALL_Bed_Demo_wzy.py",
+    "sha256": "4eb2b0bd9cb3c3db0218e47b81974a544f5acf9ee2b1deb37dea8d37c3c3fc88",
+    "bytes": 20369
+  },
+  {
+    "path": "Env_Data_Collection/GraspALL_Bed_Demo_wzy2.py",
+    "sha256": "1e1b4cb932315174b93659742f528d6b8e8582bc10e3c35d3b7f1456fc420c88",
+    "bytes": 20366
+  },
+  {
+    "path": "Env_Data_Collection/GraspALL_Bed_Fig1.py",
+    "sha256": "360c43e00ad969b5b64e2f1acd835405c344fdedd3913cf683f88b0fc60cd92b",
+    "bytes": 15580
+  },
+  {
+    "path": "Env_Data_Collection/GraspALL_Bed_Fig2.py",
+    "sha256": "eb1bb1c39d6a8cf5dd8c6e65dbdd05e78cd54c215f897714ef0c49feab9c9a0c",
+    "bytes": 16281
+  },
+  {
+    "path": "Env_Data_Collection/GraspALL_Bed_Grasp.py",
+    "sha256": "cb95d4e00c9c1e2846028b243b3d527914114cfd480afa00d4825a198fa20c1d",
+    "bytes": 39130
+  },
+  {
+    "path": "Env_Data_Collection/GraspALL_Sofa_Demo.py",
+    "sha256": "dda035ff5d7be3604cd36cad314aa3d665a418987ec21c7d28620d7951e1f30d",
+    "bytes": 20949
+  },
+  {
+    "path": "Env_Data_Collection/GraspALL_Sofa_Demo.sh",
+    "sha256": "d7c4fc12a4b7d5ce5602ffce6bc6ed5a2f01fec7d965a70943ce63deec0c45c6",
+    "bytes": 1492
+  },
+  {
+    "path": "Env_Data_Collection/GraspALL_Sofa_Demo_sh.py",
+    "sha256": "4f35246c33e2889f0cccdb5433f9c0756623453170d6fb7ce940a1f0519ac1a7",
+    "bytes": 21118
+  },
+  {
+    "path": "Env_Data_Collection/GraspALL_Sofa_Fig1.py",
+    "sha256": "555ccec73ac2800f4815589202d2e9c51b26137e009ac2808a258bbb9f90b9f7",
+    "bytes": 13865
+  },
+  {
+    "path": "Env_Data_Collection/GraspALL_Sofa_Fig2.py",
+    "sha256": "116ea43933c8382c997bd06777a784a57101642b09151de2dcf8c35731433df5",
+    "bytes": 14057
+  },
+  {
+    "path": "Env_Data_Collection/GraspALL_Sofa_Grasp.py",
+    "sha256": "a335b8c6f1900a77f4044049dac176a082ca29e7fe779d42481403873c165698",
+    "bytes": 50157
+  },
+  {
+    "path": "Env_Data_Collection/Sofa_Data_Collection.py",
+    "sha256": "039b41d995cbfc74af80721fcb65a2c10097d80bc2dc320256e6a91148872689",
+    "bytes": 35869
+  },
+  {
+    "path": "Env_Data_Collection/Sofa_Data_Collection.sh",
+    "sha256": "dc99e4ed2562fce7382498e8514adeb8db4a84ce592a4c355e7ed0cfa9779efb",
+    "bytes": 795
+  },
+  {
+    "path": "Env_Data_Collection/sofa_retrieve.py",
+    "sha256": "8a8f9a30a368f2b27fffa29aff5cb7010d975ea635dd4d2b04713642c9ceafde",
+    "bytes": 26611
+  },
+  {
+    "path": "Env_Data_Collection/sofa_stir.py",
+    "sha256": "0eb095ad353c3782b4ac62d314e5dc29d24ff6b34d20066ea1813942e5656661",
+    "bytes": 26250
+  },
+  {
+    "path": "Env_Data_Collection/test.py",
+    "sha256": "2106961534649aa05ec252a41032a370dedff620e715395fb28860ca9e25dd1f",
+    "bytes": 671
+  },
+  {
+    "path": "Env_Data_Collection/washmachine_retrieve.py",
+    "sha256": "d2d83866f6dde93bec140afaca5fcac613c948c06d2c3067f369ea5b2c041584",
+    "bytes": 15466
+  },
+  {
+    "path": "Env_Data_Collection/washmachine_stir.py",
+    "sha256": "00ead5a1b91d8c59cbbae4346c31141b9597272bfccc35c541f70a3c4ad4afe6",
+    "bytes": 23605
+  },
+  {
+    "path": "Env_Eval/basket.py",
+    "sha256": "ddcc06cc6feeaac1d1f2ca6ce0f1312e3be70be13f7e387d80d2e654bc63bb01",
+    "bytes": 26696
+  },
+  {
+    "path": "Env_Eval/bed_eval.py",
+    "sha256": "80a15a3803e3d01ec4db385e09c61fd7fe7a736e383d5346cfe1b49e7aebe4fd",
+    "bytes": 38320
+  },
+  {
+    "path": "Env_Eval/bed_test.py",
+    "sha256": "03f696c541bdd98b3be5b22e4f299f40178c132d82807c518636e360e13011d3",
+    "bytes": 36250
+  },
+  {
+    "path": "Env_Eval/sofa.py",
+    "sha256": "0d199a2f372cf0df3b99acc56d43284f143117d2ed77bdfebe57ad902833a11e",
+    "bytes": 25368
+  },
+  {
+    "path": "Env_Eval/sofa_eval.py",
+    "sha256": "80c7d3a17af08d01df04e5bc995f1b65b9d01ee154745b1482017f624ce6b4d9",
+    "bytes": 35718
+  },
+  {
+    "path": "Env_Eval/sofa_test.py",
+    "sha256": "f2c2fec11362f8f15a28ba281b1f745db37700fb60476bb42f7feebe94403566",
+    "bytes": 30832
+  },
+  {
+    "path": "Model/evaluate_stage3.py",
+    "sha256": "487c9274360d2fb9ce32f2e1e6a0ee7faf0a00e2ad25233bd4c1f46f0a8e7afa",
+    "bytes": 5213
+  },
+  {
+    "path": "Model/graspall/__init__.py",
+    "sha256": "971208ba39dccc21c8753fb64d1d3428b1867d72c20538ebc0db32c12fd7a206",
+    "bytes": 465
+  },
+  {
+    "path": "Model/graspall/config.py",
+    "sha256": "fc420d6286a40c91645dfd021b51c034ca2a2b9485bcd6284327458ed50f2533",
+    "bytes": 2135
+  },
+  {
+    "path": "Model/graspall/data.py",
+    "sha256": "6043e4e5e1dc1f97532aef8b7089665bb2873424a19adb8f04a5b5d0e2e7cfe0",
+    "bytes": 8853
+  },
+  {
+    "path": "Model/graspall/grasp.py",
+    "sha256": "5ebe8f8d54b7564a436b8564490391ce0897e33b03135b93ef5eb44c949680d2",
+    "bytes": 3625
+  },
+  {
+    "path": "Model/graspall/layers.py",
+    "sha256": "05cfa106d7e1b1de72f39fbd61541d51f618845a9244acaa0a68237db1e42b7b",
+    "bytes": 5894
+  },
+  {
+    "path": "Model/graspall/metrics.py",
+    "sha256": "13d0ec5939fb204a57ea020e649441d5e701ae8eadfbfda1a074a458066da285",
+    "bytes": 4402
+  },
+  {
+    "path": "Model/graspall/model.py",
+    "sha256": "c7abdf2c0a8baee877fcb7757b080dc2c13f671a19841f818ed81c43e143f15c",
+    "bytes": 16401
+  },
+  {
+    "path": "Model/graspall/training.py",
+    "sha256": "73362821f8d127b13db67e825eae4dff84e4247df372de16a01b6aa580a3a7ef",
+    "bytes": 7437
+  },
+  {
+    "path": "Model/infer.py",
+    "sha256": "225ba19086f2698b435f59f35c9f54ae59d89ba7aa576ff2253d7479a78fd743",
+    "bytes": 2654
+  },
+  {
+    "path": "Model/README.md",
+    "sha256": "6f7b91c29c63cfcd7e273b91300e6af5f34c26510a92c65edcf4361e9dea70cb",
+    "bytes": 4101
+  },
+  {
+    "path": "Model/requirements.txt",
+    "sha256": "5157f0116847186eb0a1bb78ab26696b6ba234caa33ca7b1aa233abcef7ff9e5",
+    "bytes": 50
+  },
+  {
+    "path": "Model/RUNS.md",
+    "sha256": "017a5bcbff0e2ab12c7bd027e4a2e0bed41c67028483ea4bd025186633e3165e",
+    "bytes": 537
+  },
+  {
+    "path": "Model/tools/convert_masks_to_labels.py",
+    "sha256": "5d4e13ca509db46431117ebebebe6e94481815a9804fb36d9d01bf383d2673f2",
+    "bytes": 6821
+  },
+  {
+    "path": "Model/train.py",
+    "sha256": "acb8cfa97b31ad7d69cef69113290e9e50b2dfbf4c5fe6181f92ebdcbd39a6ba",
+    "bytes": 14616
+  },
+  {
+    "path": "Model_PLC2/evaluate_stage3.py",
+    "sha256": "b1498a6415993efdeb4a55e2af17260360994594141954a63c88ac51873df739",
+    "bytes": 5674
+  },
+  {
+    "path": "Model_PLC2/graspall/__init__.py",
+    "sha256": "5e89e719e84879f3a7e51e3147bc2c16b847cd46e28280839b698859392a3054",
+    "bytes": 545
+  },
+  {
+    "path": "Model_PLC2/graspall/config.py",
+    "sha256": "481e53a9ec670bbc35bfae0bb6f0829b5969d42617a8673ca0e87c8cc2de44ab",
+    "bytes": 2414
+  },
+  {
+    "path": "Model_PLC2/graspall/data.py",
+    "sha256": "9db2209caffc6fc64fa6caadfb47e2b8f5ac1be95451094fe84a8f12aeb530b1",
+    "bytes": 9427
+  },
+  {
+    "path": "Model_PLC2/graspall/grasp.py",
+    "sha256": "086fe04a89d4764fc49c16fe1646e2ab30eb54075ba8866b8231accb745fe351",
+    "bytes": 3734
+  },
+  {
+    "path": "Model_PLC2/graspall/inference.py",
+    "sha256": "56940757b46412a1fe2246e4d21b5850c355ee5b80e7419e8145b1340bd14eff",
+    "bytes": 13930
+  },
+  {
+    "path": "Model_PLC2/graspall/layers.py",
+    "sha256": "05cfa106d7e1b1de72f39fbd61541d51f618845a9244acaa0a68237db1e42b7b",
+    "bytes": 5894
+  },
+  {
+    "path": "Model_PLC2/graspall/metrics.py",
+    "sha256": "13d0ec5939fb204a57ea020e649441d5e701ae8eadfbfda1a074a458066da285",
+    "bytes": 4402
+  },
+  {
+    "path": "Model_PLC2/graspall/model.py",
+    "sha256": "db741bd1985678ef33377167e82880f9d3b4dfa8154ddb3a72fd51ce3cc9bbba",
+    "bytes": 22062
+  },
+  {
+    "path": "Model_PLC2/graspall/training.py",
+    "sha256": "78ba57a072990ce6b28424e76b2042e60f01c9e0a0c5c9ba04595cecd319953c",
+    "bytes": 10395
+  },
+  {
+    "path": "Model_PLC2/infer.py",
+    "sha256": "1b31c7e3599182af636a5f6eda99ef5816f8325fccaab7ddf1518a2e7da8e74a",
+    "bytes": 2783
+  },
+  {
+    "path": "Model_PLC2/model_one_reference.py",
+    "sha256": "2321c45f13dcd4b1043ef02bddd0ee4f699e605190bf3ae78581eb40db373cf1",
+    "bytes": 23538
+  },
+  {
+    "path": "Model_PLC2/model_three_reference.py",
+    "sha256": "b12d59514bb8fbb72f017a22ecac515e220de2f09cc7e03805a3f9387ea005ee",
+    "bytes": 9487
+  },
+  {
+    "path": "Model_PLC2/model_two_reference.py",
+    "sha256": "1b0360654e3f810f79cd24740fc008aeba04d24b5c10e5d259dbb0830175d08a",
+    "bytes": 9862
+  },
+  {
+    "path": "Model_PLC2/requirements.txt",
+    "sha256": "5157f0116847186eb0a1bb78ab26696b6ba234caa33ca7b1aa233abcef7ff9e5",
+    "bytes": 50
+  },
+  {
+    "path": "Model_PLC2/stage1_reference.py",
+    "sha256": "dd7af503d9f50503d76b6849e5d1ad1df9eaa5506dc6a02c16f1f9310e096d57",
+    "bytes": 12114
+  },
+  {
+    "path": "Model_PLC2/stage2_reference.py",
+    "sha256": "86fef7b2e20bd3cb06913675e4ecd2adfce8229b0fa7aebeeaeb9850b68baa2a",
+    "bytes": 12675
+  },
+  {
+    "path": "Model_PLC2/stage3_reference.py",
+    "sha256": "21769f5999099c17aece113c7f35055800e9c6813a2b04746b39615b357c4276",
+    "bytes": 13635
+  },
+  {
+    "path": "Model_PLC2/train.py",
+    "sha256": "1c062d1c468417aa0b7d3929b6ec8bdc2bc3eb4ac7e5902a649f249ba1835fa2",
+    "bytes": 20648
+  },
+  {
+    "path": "Model_PLC2/train_stage3_direct.py",
+    "sha256": "541cc4e2329c7ea9482715ab25e68f933bd00751f99c0c59e1c35ec11e174097",
+    "bytes": 11925
+  },
+  {
+    "path": "Model_Train/Basket_Model_train.py",
+    "sha256": "2b8cfa4fefc656843c826e2c0401b1b83514281cb8068c6a7432e3df702eda1c",
+    "bytes": 8565
+  },
+  {
+    "path": "Model_Train/Basket_PickModel_train.py",
+    "sha256": "d5dbd858a2133707ceda86e6c88fafb6daa2b577e0db9b7477e7ac589d16e1e6",
+    "bytes": 8609
+  },
+  {
+    "path": "Model_Train/Basket_PlaceModel_train.py",
+    "sha256": "c636c0a37e5b415c26f5098082436292e1796e6033cd7a784ccf785d14e9c66b",
+    "bytes": 8895
+  },
+  {
+    "path": "Model_Train/config.py",
+    "sha256": "0e3dc7bc0055c996528be1f400296617b5f83573ed010bb9a14c9f9ec8ef18ec",
+    "bytes": 2081
+  },
+  {
+    "path": "Model_Train/Data_Utils/DataLoader_AffModel.py",
+    "sha256": "83d790d05caabcb131e758323db3e37e29bd4bbb358521873fb4e3b20da8f2d0",
+    "bytes": 2213
+  },
+  {
+    "path": "Model_Train/Data_Utils/DataLoader_PickModel.py",
+    "sha256": "49df097b3f67e3a17e080d5a87261660680479f08677fc49744172a8b5159afb",
+    "bytes": 2216
+  },
+  {
+    "path": "Model_Train/Data_Utils/DataLoader_PlaceModel.py",
+    "sha256": "a118a853c57716361a311450e27837cec3b09830dd69aca18f3c1329b24f69b7",
+    "bytes": 2286
+  },
+  {
+    "path": "Model_Train/Data_Utils/utils.py",
+    "sha256": "77c571cdce201c7a15cdd315f2ce1db3f25f344d3ef9b6e678d40a7c5f7bf0e6",
+    "bytes": 2482
+  },
+  {
+    "path": "Model_Train/Data_Utils/visualizer_utils.py",
+    "sha256": "8b7f8c39c652feaeb37d177e7d811d6be145919d882312de15190c2afdc21f68",
+    "bytes": 4602
+  },
+  {
+    "path": "Model_Train/Model/pointnet2_Aff_Model.py",
+    "sha256": "13743e14d5d623bccd35ef24f1922d569a4d58d9f1733181ba5c9f5c1fa53c4d",
+    "bytes": 3455
+  },
+  {
+    "path": "Model_Train/Model/pointnet2_Pick_Model.py",
+    "sha256": "3fa80481ae081cc1c5708b91c27c9e9a8e6da781839ce607c7c862e208903552",
+    "bytes": 3459
+  },
+  {
+    "path": "Model_Train/Model/pointnet2_Place_Model.py",
+    "sha256": "1f13ad0accb337a9dc83a1abe9f09959ebebacb2b8024bbfbaee57535d8ab3f0",
+    "bytes": 6345
+  },
+  {
+    "path": "Model_Train/Model/pointnet2_seg_ssg.py",
+    "sha256": "a6d3096dea6b13fcf961abfb17ab8c3f4efad34524b9b182e3a536c204f86299",
+    "bytes": 3443
+  },
+  {
+    "path": "Model_Train/Model/pointnet2_utils.py",
+    "sha256": "6b2ff37d5b1a1c56cb82273e6ac3f4bdd0ca67d423f45c5e9504905de377ad41",
+    "bytes": 11167
+  },
+  {
+    "path": "Model_Train/Sofa_Model_train.py",
+    "sha256": "5d2cc0133317aad44585d3dc0feadf50e6b2ab426939c13712a9e61d765d03ac",
+    "bytes": 8791
+  },
+  {
+    "path": "Model_Train/Sofa_PickModel_train.py",
+    "sha256": "b8d31171d221555053ce7983e2d7d7d4fb447e59f62a833d1dc21817b353d65a",
+    "bytes": 8593
+  },
+  {
+    "path": "Model_Train/Sofa_PlaceModel_train.py",
+    "sha256": "db19f172eeeb0ef4a5a301a1434052e0966e3bb191beaed1a5abb34c1ae1cbd9",
+    "bytes": 8874
+  },
+  {
+    "path": "Model_Train/WM_Model_train.py",
+    "sha256": "958442c3fc0ee60c7a650409f51ff800cf3d9933ec2b20a65f19f33257c64665",
+    "bytes": 8490
+  },
+  {
+    "path": "Model_Train/WM_PickModel_train.py",
+    "sha256": "7ae7b309806f24bb81a2af6ad0a251a9740b524a2812b072f494fdf2101f3643",
+    "bytes": 8626
+  },
+  {
+    "path": "Model_Train/WM_PlaceModel_train.py",
+    "sha256": "d64d766e068af7d2defd6f9d92dff4758a637b8b3fa18f8ee01cb0a2ea32a1d1",
+    "bytes": 8932
+  },
+  {
+    "path": "prepare_local.py",
+    "sha256": "b8038e483cb0c26d9221522ced7b6f769b8856a4338adbee99258136b30aa07c",
+    "bytes": 1697
+  },
+  {
+    "path": "README.md",
+    "sha256": "4d1ed653c605cce01aa7c37d92a77c9e7d4d177c6916055e97259181b8dde077",
+    "bytes": 11692
+  },
+  {
+    "path": "Release/__init__.py",
+    "sha256": "45f37ca9d1e8035dfac4a9d1dfb2ea3b45bd5b3152c1993746c67432c037309b",
+    "bytes": 69
+  },
+  {
+    "path": "Release/Data/Bed/Json/json_10_0.json",
+    "sha256": "ec6dffec2b2154e217dbb99f3e0ea32ac6ba1ae99715b430c48ff5aa84f6ba5a",
+    "bytes": 301
+  },
+  {
+    "path": "Release/Data/Bed/Json/json_11_0.json",
+    "sha256": "ec6dffec2b2154e217dbb99f3e0ea32ac6ba1ae99715b430c48ff5aa84f6ba5a",
+    "bytes": 301
+  },
+  {
+    "path": "Release/Data/Bed/Json/json_12_0.json",
+    "sha256": "ec6dffec2b2154e217dbb99f3e0ea32ac6ba1ae99715b430c48ff5aa84f6ba5a",
+    "bytes": 301
+  },
+  {
+    "path": "Release/Data/Bed/Json/json_1_0.json",
+    "sha256": "ec6dffec2b2154e217dbb99f3e0ea32ac6ba1ae99715b430c48ff5aa84f6ba5a",
+    "bytes": 301
+  },
+  {
+    "path": "Release/Data/Bed/Json/json_2_0.json",
+    "sha256": "ec6dffec2b2154e217dbb99f3e0ea32ac6ba1ae99715b430c48ff5aa84f6ba5a",
+    "bytes": 301
+  },
+  {
+    "path": "Release/Data/Bed/Json/json_3_0.json",
+    "sha256": "ec6dffec2b2154e217dbb99f3e0ea32ac6ba1ae99715b430c48ff5aa84f6ba5a",
+    "bytes": 301
+  },
+  {
+    "path": "Release/Data/Bed/Json/json_4_0.json",
+    "sha256": "ec6dffec2b2154e217dbb99f3e0ea32ac6ba1ae99715b430c48ff5aa84f6ba5a",
+    "bytes": 301
+  },
+  {
+    "path": "Release/Data/Bed/Json/json_5_0.json",
+    "sha256": "ec6dffec2b2154e217dbb99f3e0ea32ac6ba1ae99715b430c48ff5aa84f6ba5a",
+    "bytes": 301
+  },
+  {
+    "path": "Release/Data/Bed/Json/json_6_0.json",
+    "sha256": "ec6dffec2b2154e217dbb99f3e0ea32ac6ba1ae99715b430c48ff5aa84f6ba5a",
+    "bytes": 301
+  },
+  {
+    "path": "Release/Data/Bed/Json/json_7_0.json",
+    "sha256": "ec6dffec2b2154e217dbb99f3e0ea32ac6ba1ae99715b430c48ff5aa84f6ba5a",
+    "bytes": 301
+  },
+  {
+    "path": "Release/Data/Bed/Json/json_8_0.json",
+    "sha256": "ec6dffec2b2154e217dbb99f3e0ea32ac6ba1ae99715b430c48ff5aa84f6ba5a",
+    "bytes": 301
+  },
+  {
+    "path": "Release/Data/Bed/Json/json_9_0.json",
+    "sha256": "ec6dffec2b2154e217dbb99f3e0ea32ac6ba1ae99715b430c48ff5aa84f6ba5a",
+    "bytes": 301
+  },
+  {
+    "path": "Release/Data/Sofa/Json/json_10_0.json",
+    "sha256": "35f23bcea973efd1d7b82f44d77a8f049599b23cb48f175a87dff3ffb8f11bdf",
+    "bytes": 306
+  },
+  {
+    "path": "Release/Data/Sofa/Json/json_11_0.json",
+    "sha256": "35f23bcea973efd1d7b82f44d77a8f049599b23cb48f175a87dff3ffb8f11bdf",
+    "bytes": 306
+  },
+  {
+    "path": "Release/Data/Sofa/Json/json_12_0.json",
+    "sha256": "35f23bcea973efd1d7b82f44d77a8f049599b23cb48f175a87dff3ffb8f11bdf",
+    "bytes": 306
+  },
+  {
+    "path": "Release/Data/Sofa/Json/json_1_0.json",
+    "sha256": "35f23bcea973efd1d7b82f44d77a8f049599b23cb48f175a87dff3ffb8f11bdf",
+    "bytes": 306
+  },
+  {
+    "path": "Release/Data/Sofa/Json/json_2_0.json",
+    "sha256": "35f23bcea973efd1d7b82f44d77a8f049599b23cb48f175a87dff3ffb8f11bdf",
+    "bytes": 306
+  },
+  {
+    "path": "Release/Data/Sofa/Json/json_3_0.json",
+    "sha256": "35f23bcea973efd1d7b82f44d77a8f049599b23cb48f175a87dff3ffb8f11bdf",
+    "bytes": 306
+  },
+  {
+    "path": "Release/Data/Sofa/Json/json_4_0.json",
+    "sha256": "35f23bcea973efd1d7b82f44d77a8f049599b23cb48f175a87dff3ffb8f11bdf",
+    "bytes": 306
+  },
+  {
+    "path": "Release/Data/Sofa/Json/json_5_0.json",
+    "sha256": "35f23bcea973efd1d7b82f44d77a8f049599b23cb48f175a87dff3ffb8f11bdf",
+    "bytes": 306
+  },
+  {
+    "path": "Release/Data/Sofa/Json/json_6_0.json",
+    "sha256": "35f23bcea973efd1d7b82f44d77a8f049599b23cb48f175a87dff3ffb8f11bdf",
+    "bytes": 306
+  },
+  {
+    "path": "Release/Data/Sofa/Json/json_7_0.json",
+    "sha256": "35f23bcea973efd1d7b82f44d77a8f049599b23cb48f175a87dff3ffb8f11bdf",
+    "bytes": 306
+  },
+  {
+    "path": "Release/Data/Sofa/Json/json_8_0.json",
+    "sha256": "35f23bcea973efd1d7b82f44d77a8f049599b23cb48f175a87dff3ffb8f11bdf",
+    "bytes": 306
+  },
+  {
+    "path": "Release/Data/Sofa/Json/json_9_0.json",
+    "sha256": "35f23bcea973efd1d7b82f44d77a8f049599b23cb48f175a87dff3ffb8f11bdf",
+    "bytes": 306
+  },
+  {
+    "path": "Release/Env_Config/__init__.py",
+    "sha256": "6cdf41dcf95d407bc0c4278e8b9e08d91687b76825874e82f461684808576176",
+    "bytes": 44
+  },
+  {
+    "path": "Release/Env_Config/Camera/__init__.py",
+    "sha256": "82807fb7e25dbc590cf9f96949937561e419ee862932e318a50474c5bd01cb76",
+    "bytes": 41
+  },
+  {
+    "path": "Release/Env_Config/Camera/Bed_Camera.py",
+    "sha256": "cfed6dacf4b1c977d679a93c63588ef943e47fe9f70d547ff25dbf6adf0031e8",
+    "bytes": 9316
+  },
+  {
+    "path": "Release/Env_Config/Camera/Recording_Camera.py",
+    "sha256": "8a13171c60f3a2fc1cd72a04d2661b7c6fd6d26e8c33d55db8e59f3b02fffbb0",
+    "bytes": 6676
+  },
+  {
+    "path": "Release/Env_Config/Camera/Sofa_Point_Cloud_Camera.py",
+    "sha256": "343b58b20cc4f2d4597d3b7bf8009b209cb73cf95a80a92fd7666e2ddb1eb9a7",
+    "bytes": 27298
+  },
+  {
+    "path": "Release/Env_Config/Config/__init__.py",
+    "sha256": "d54d8c8f57ff7c5821f7c1279b3982254ad4e176a966b55bdc8a53c2f79aabfd",
+    "bytes": 40
+  },
+  {
+    "path": "Release/Env_Config/Config/bed_config.py",
+    "sha256": "f75b941b7305502f0b66af26901eb9d6ec955f577674ded56374556d91ad003e",
+    "bytes": 16280
+  },
+  {
+    "path": "Release/Env_Config/Config/sofa_config.py",
+    "sha256": "beeedf28333bea9cfaea07f502d35ff17be293a320948c0164b44de19b7b8b15",
+    "bytes": 18312
+  },
+  {
+    "path": "Release/Env_Config/Garment/__init__.py",
+    "sha256": "f04e2c06dbb7ff7dca3431c6b9a0ad87213ada4e0a2e30209eea5f3c5f8ff8ed",
+    "bytes": 33
+  },
+  {
+    "path": "Release/Env_Config/Garment/Garment.py",
+    "sha256": "5d68867546033cf01f0c4424f9ec93985788f9d64c3b83266b66e69392078726",
+    "bytes": 7619
+  },
+  {
+    "path": "Release/Env_Config/Robot/__init__.py",
+    "sha256": "5ed7f74ef58a7340fe5544b8bc1e0a5b3c8f0843faa3e491ef7d51d452252584",
+    "bytes": 32
+  },
+  {
+    "path": "Release/Env_Config/Robot/WrapFranka.py",
+    "sha256": "f400fa8dfc2b8303a2e474fba3f38de0fe302596ddf32e7e06b30e1fceb46752",
+    "bytes": 28016
+  },
+  {
+    "path": "Release/Env_Config/Room/__init__.py",
+    "sha256": "56818e4fe34b389a2a7d26ad5547573f736f0f440ab48139377b3b3defd5c342",
+    "bytes": 28
+  },
+  {
+    "path": "Release/Env_Config/Room/Room.py",
+    "sha256": "b348d8c9bc66ad7aaac11f96bc4af0f7857fcb0e41ad93af586a15d5009cc948",
+    "bytes": 5811
+  },
+  {
+    "path": "Release/Env_Config/runtime.py",
+    "sha256": "6f8b46cf97a7099a8326dcef73fe36dfd12eeafe4dfe7b5a2e85882caae047f8",
+    "bytes": 436
+  },
+  {
+    "path": "Release/Env_Config/Utils_Project/__init__.py",
+    "sha256": "988ff795c048e3d0afa19be06aa48f87922f94330af48beadb14e98ef11ec70f",
+    "bytes": 34
+  },
+  {
+    "path": "Release/Env_Config/Utils_Project/affordance.py",
+    "sha256": "b5d124fa24ab79380bda630cda39a81f7d7b97568587b45369432cac200fd921",
+    "bytes": 78188
+  },
+  {
+    "path": "Release/Env_Config/Utils_Project/AttachmentBlock.py",
+    "sha256": "4d12270e9748234eeceb88a343ebb30b854ce36dcc5f8d0444e5e394103f4b29",
+    "bytes": 4575
+  },
+  {
+    "path": "Release/Env_Config/Utils_Project/Bed_Collision_Group.py",
+    "sha256": "4f89d5330ca3520f31fd323c4e09d0761d8dbad459e71096ac49d6047ac7e3ec",
+    "bytes": 6275
+  },
+  {
+    "path": "Release/Env_Config/Utils_Project/Sofa_Collision_Group.py",
+    "sha256": "0ea099d33e2f45f0ec0a12bc697d867e470c9a56780d85574c5e082807b16cc3",
+    "bytes": 6029
+  },
+  {
+    "path": "Release/Env_Config/Utils_Project/utils.py",
+    "sha256": "48ceab40262b3b6636f9771684ee476bb5dd71942d002e7e5a54012f4d315db1",
+    "bytes": 23348
+  },
+  {
+    "path": "Release/Env_Data_Collection/__init__.py",
+    "sha256": "dab91222ce83e932378c4ab971b05b915e99d2c9d054bbe25f371b129e9c77b6",
+    "bytes": 49
+  },
+  {
+    "path": "Release/Env_Data_Collection/Bed_Data_Collection.py",
+    "sha256": "5639be3275888fa50c7894a3d753486953c5592e7b3f298270c4e8be28a6722b",
+    "bytes": 16870
+  },
+  {
+    "path": "Release/Env_Data_Collection/Bed_Data_Collection.sh",
+    "sha256": "02b039bdd6f0cb1d435fb40fff33b65798b17237d04830391a0c7bd37e8b927e",
+    "bytes": 370
+  },
+  {
+    "path": "Release/Env_Data_Collection/Sofa_Data_Collection.py",
+    "sha256": "e34132f28c9d9a1563a5e5c19014f2ab3c24aa53d24c8dea592cafac22fe44af",
+    "bytes": 46178
+  },
+  {
+    "path": "Release/Env_Data_Collection/Sofa_Data_Collection.sh",
+    "sha256": "8a1f093567bdbef01eb3884c6dbef08dfa77027bc12461e8f73c8810660c0859",
+    "bytes": 371
+  },
+  {
+    "path": "Release/Env_Eval/__init__.py",
+    "sha256": "47351c294eda183e3e878770e766d4476cb7d5e2fb8d7c68354e4b6dd776385b",
+    "bytes": 44
+  },
+  {
+    "path": "Release/Env_Eval/bed_eval.py",
+    "sha256": "5ba2d8c4df491bad7bbb5857bd746869eb05b5b18d26fed50ebf9faf1ff4e4de",
+    "bytes": 38438
+  },
+  {
+    "path": "Release/Env_Eval/bed_test.py",
+    "sha256": "1ba8ff45e892bbb516ca36f181b7f8a2d274465cb4d479cc81d684d4728d65fb",
+    "bytes": 36368
+  },
+  {
+    "path": "Release/Env_Eval/sofa_eval.py",
+    "sha256": "fb69c0de7371932654915fe33c52e15a18b70252b0900b2f097750ccf12961f2",
+    "bytes": 36131
+  },
+  {
+    "path": "Release/Env_Eval/sofa_test.py",
+    "sha256": "72f72a48c377b3e77c9965d3e3e0287385a40be19d72acb4544be9a617034215",
+    "bytes": 31245
+  },
+  {
+    "path": "Release/README.md",
+    "sha256": "8752cdea61fbb6a5cc30632990afe216e4f29c367fa469a5d5465e584d35d090",
+    "bytes": 2863
+  },
+  {
+    "path": "Release/requirements.txt",
+    "sha256": "92c6b5cb0502e99553eea35625d3a3ea4607766979a38aca786d6d2ebefa5b2d",
+    "bytes": 32
+  },
+  {
+    "path": "Release/run_python.sh",
+    "sha256": "9716919bab2fd09e5a9d5f81ebdacef59bcfd9ff334c691c13b2cc61d4c91271",
+    "bytes": 645
+  },
+  {
+    "path": "Release/smoke_test.py",
+    "sha256": "e7ed9bf6ee294eb8a2ea93b9d4f823e681f6da5711a41d372379d1f78f701b60",
+    "bytes": 5608
+  },
+  {
+    "path": "requirements-simulation.txt",
+    "sha256": "76275c8c7e620db3e35ff7a5978e8a6aac97167ed6dd541ee93923b8a8f39fad",
+    "bytes": 112
+  }
+]
