@@ -40,7 +40,7 @@ conditions.</b>
 ## TODO
 
 - [x] Release the model code, <a href="https://drive.google.com/file/d/1sPdWhs7uebueDkEJOJXiukG5mDlS0zTD/view?usp=drive_link" target="_blank">checkpoints</a> and <a href="https://drive.google.com/file/d/1sPdWhs7uebueDkEJOJXiukG5mDlS0zTD/view?usp=drive_link" target="_blank">MIGG dataset</a>.
-- [ ] Release simulation <a href="https://huggingface.co/datasets/Hwsss/GraspALL-Asset/tree/main/Assets" target="_blank">assets</a> and evaluation environment.
+- [ ] Release simulation <a href="https://huggingface.co/datasets/Hwsss/GraspALL-Asset" target="_blank">assets</a> and evaluation environment.
 
 ## Acknowledgement
 
