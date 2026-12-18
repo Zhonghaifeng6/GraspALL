@@ -57,3 +57,7 @@ If you find this project useful, please consider citing GraspALL:
   booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition},
   year={2026}
 }
+
+## Isaac Sim 4.5.0 data collection
+
+See the [Bed and Sofa collection guide](Data_Collection/README.md) for setup and batch capture.
